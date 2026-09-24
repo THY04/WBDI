@@ -1,0 +1,30 @@
+--------------------------------------------------
+Node FS
+--------------------------------------------------
+
+1. Fjallraven - Foldsack - $109.95
+2. Mens Casual Premium Slim Fit T-Shirts - $22.30
+3. Mens Cotton Jacket - $55.99
+...
+------------------------------------
+ Maximum price of product
+1. SSD: 1,000$
+------------------------------------
+ Minimum price of product
+1. Men's Cotton Jacket - $55.99
+------------------------------------
+ Count Product by Category 
+1. men's clothing 12
+2. jewelery 23
+3. electronics 4
+4. women's clothing 8
+----------------------------------------
+
+1 fs module ក្នុង Node.js គឺជាអ្វី?
+2 តើអ្នកអាច import fs module ដោយរបៀបណា?
+4 តើអ្នកអាចបង្កើត file ថ្មីដោយប្រើ fs ដោយរបៀបណា?
+5 តើអ្នកអាច read contents របស់ file ដោយរបៀបណា?
+7 តើអ្នកអាច write data ទៅក្នុង file ដោយរបៀបណា?
+8 តើ fs.writeFile() និង fs.appendFile() ខុសគ្នាដូចម្តេច?
+9 តើអ្នកអាចបន្ថែម data ថ្មីទៅក្នុង file ដែលមានស្រាប់ដោយរបៀបណា?
+10 តើអ្នកអាចលុប file ដោយប្រើ fs module ដោយរបៀបណា?
