@@ -1,0 +1,14 @@
+------------------------------
+LAB 2
+------------------------------
+Topic: ES Modules (JavaScript)
+
+1. Explain what ES Modules are.
+2. Differentiate between CommonJS and ES Modules.
+3. Export variables, functions.
+4. Import modules using different techniques.
+5. Create reusable JavaScript modules.
+6. Build a simple multi-file application using ES Modules
+------------------------------
+deadline: 12/08/26
+Score: 10pts
